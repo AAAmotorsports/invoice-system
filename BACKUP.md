@@ -101,3 +101,7 @@ Cloudflare R2 (shopflow-backup バケット) に保存
 - Cloudflare R2: 無料枠 10GB / エグレス無料
 - Firebase 読み取り: 無料枠内（1日 1回のみ）
 - **合計: 月 ¥0**
+
+## 稼働記録
+
+- 2026-12-31: cron 継続稼働確認 (60日無 push による scheduled workflow 自動停止タイマーをリセット)
